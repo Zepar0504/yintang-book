@@ -1,0 +1,17 @@
+note: 由阅读 APP 书源导入生成
+sources:
+- base_url: https://www.bqg1234.com
+  chapter_content_selector: id.content@html
+  description: 从阅读 APP 导入的书源
+  name: 笔趣阁
+  search_path: /user/search.html?q={{key}}
+- base_url: https://www.69shu.com
+  chapter_content_selector: id.content@text
+  description: 从阅读 APP 导入的书源
+  name: 69 书吧
+  search_path: /search?keyword={{key}}
+- base_url: https://www.hongshu.com
+  chapter_content_selector: class.content@text
+  description: 从阅读 APP 导入的书源
+  name: 红薯网
+  search_path: /search?keyword={{key}}

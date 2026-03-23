@@ -1,0 +1,48 @@
+[
+  {
+    "sourceName": "笔趣阁",
+    "sourceUrl": "https://www.bqg1234.com",
+    "searchUrl": "https://www.bqg1234.com/user/search.html?q={{key}}",
+    "ruleSearch": {
+      "author": "tag.dd@text",
+      "bookName": "tag.dt@text"
+    },
+    "ruleBookInfo": {
+      "name": "tag.h1@text",
+      "author": "tag.dd@text",
+      "intro": "tag.p@text"
+    },
+    "ruleToc": "id.list a@text",
+    "ruleContent": "id.content@html"
+  },
+  {
+    "sourceName": "69 书吧",
+    "sourceUrl": "https://www.69shu.com",
+    "searchUrl": "https://www.69shu.com/search?keyword={{key}}",
+    "ruleSearch": {
+      "author": "tag.span@text",
+      "bookName": "tag.h4@text"
+    },
+    "ruleBookInfo": {
+      "name": "tag.h1@text",
+      "author": "tag.span@text"
+    },
+    "ruleToc": "class.chapter-list a@text",
+    "ruleContent": "id.content@text"
+  },
+  {
+    "sourceName": "红薯网",
+    "sourceUrl": "https://www.hongshu.com",
+    "searchUrl": "https://www.hongshu.com/search?keyword={{key}}",
+    "ruleSearch": {
+      "author": "class.author@text",
+      "bookName": "class.title@text"
+    },
+    "ruleBookInfo": {
+      "name": "class.book-name@text",
+      "author": "class.author@text"
+    },
+    "ruleToc": "class.chapter-list a@text",
+    "ruleContent": "class.content@text"
+  }
+]

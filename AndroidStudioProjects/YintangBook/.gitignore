@@ -1,0 +1,26 @@
+# Gradle files
+.gradle/
+build/
+*/build/
+*.iml
+local.properties
+
+# IntelliJ IDEA
+.idea/
+.captures/
+
+# Android Studio
+.externalNativeBuild/
+.cxx/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Gradle wrapper
+gradle/wrapper/gradle-wrapper.jar
+
+# Downloads directory (contains large files and downloaded content)
+downloads/

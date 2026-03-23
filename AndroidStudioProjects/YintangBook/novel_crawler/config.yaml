@@ -1,0 +1,26 @@
+# 书源配置文件
+# 使用维基文库 - 提供公版中文古典文学
+
+sources:
+  - name: "维基文库"
+    base_url: "https://zh.wikisource.org"
+    search_path: "/wiki/Special:Search?search="
+    encoding: "utf-8"
+
+# 下载配置
+download:
+  # 默认下载目录
+  default_dir: "./downloads"
+  # 并发请求数限制
+  max_concurrent: 10
+  # 请求延迟（秒）
+  request_delay: 0.5
+  # 失败重试次数
+  retry_count: 3
+
+# 爬虫配置
+crawler:
+  # 请求超时（秒）
+  timeout: 10
+  # 随机 User-Agent
+  random_ua: true
